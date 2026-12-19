@@ -45,6 +45,8 @@
                 <span class="badge">iPadOS</span>
                 <span class="badge">macOS</span>
                 <span class="badge">Budget seul ou à deux</span>
+                <span class="badge">Siri</span>
+                <span class="badge">Français · English</span>
             </div>
         </div>
     </header>
@@ -101,6 +103,18 @@
                         <div class="feature-icon">🏷️</div>
                         <h3>Catégories personnalisables</h3>
                         <p>Plus de 120 catégories fournies, à renommer, masquer ou compléter selon votre terminologie.</p>
+                    </div>
+
+                    <div class="feature-card">
+                        <div class="feature-icon">🗣️</div>
+                        <h3>Raccourcis Siri</h3>
+                        <p>« Ajoute une dépense Épicerie dans MyBudget »: Siri demande le montant, le paiement et la section, puis enregistre la transaction.</p>
+                    </div>
+
+                    <div class="feature-card">
+                        <div class="feature-icon">🌐</div>
+                        <h3>Français et anglais</h3>
+                        <p>L'application s'affiche dans la langue de votre appareil: français ou anglais (anglais par défaut).</p>
                     </div>
 
                     <div class="feature-card">
@@ -173,6 +187,16 @@
                     </article>
 
                     <article class="guide-article">
+                        <h3>🌐 Langue</h3>
+                        <p>MyBudget s'affiche en <strong>français</strong> ou en <strong>anglais</strong> selon la langue de votre appareil (anglais pour toute autre langue). Pour choisir la langue de MyBudget seulement: Réglages → Apps → MyBudget → Langue (sur Mac: Réglages Système → Général → Langue et région).</p>
+                        <ul>
+                            <li>Les montants, les dates et les pourcentages suivent aussi votre langue et votre région. Les montants sont en dollars canadiens.</li>
+                            <li>Les catégories fournies sont traduites; vos catégories ajoutées ou renommées s'affichent telles que vous les avez écrites.</li>
+                            <li>Votre partenaire peut utiliser une autre langue que vous: les données échangées restent compatibles.</li>
+                        </ul>
+                    </article>
+
+                    <article class="guide-article">
                         <h3>📋 Sommaire</h3>
                         <p>En haut, sous le titre, la bannière des participants indique <strong>qui vous êtes</strong> pour l'application et, pour un budget partagé, le nom de votre partenaire. Touchez-la pour les modifier.</p>
                         <ul>
@@ -195,7 +219,7 @@
                             <li><strong>Budget partagé avec un partenaire</strong> - Désactivez pour un budget pour une personne seule</li>
                             <li><strong>Nom du partenaire</strong> - Visible seulement pour un budget partagé</li>
                         </ul>
-                        <p>Chaque partenaire inscrit les mêmes noms, inversés, sur son appareil. Les noms servent à nommer et signer les fichiers échangés (ex.: <code>MyBudget_Base_Jos_vers_Marie_2026-12-15.json</code>), à personnaliser les messages et le rapport de contrôle, et à vérifier la provenance d'un fichier reçu.</p>
+                        <p>Chaque partenaire inscrit les mêmes noms, inversés, sur son appareil. Les noms servent à nommer et signer les fichiers échangés (ex.: <code>MyBudget_Base_Jos_vers_Marie_2026-12-15.json</code>; « to » au lieu de « vers » si l'application est en anglais), à personnaliser les messages et le rapport de contrôle, et à vérifier la provenance d'un fichier reçu.</p>
                         <p><strong>Budget seul:</strong> la ligne du partenaire, la section Synchro Base et les options d'échange Base sont masquées. La répartition coût / pourcentage reste disponible dans Base. Vous pouvez ajouter un partenaire à tout moment en réactivant l'option.</p>
                     </article>
 
@@ -210,6 +234,32 @@
                             <li><strong>Rétablir la liste fournie</strong> - Retour à la liste d'origine, sans toucher aux transactions</li>
                         </ul>
                         <p>Le nombre de transactions par catégorie est affiché. « Adhoc » ne peut pas être modifiée, car elle sert aux calculs du Sommaire. La liste est incluse dans l'Export JSON.</p>
+                    </article>
+
+                    <article class="guide-article">
+                        <h3>🗣️ Raccourcis Siri</h3>
+                        <p>Ajoutez une transaction à la voix, sans ouvrir l'application. Exemple pour une épicerie de 87,90 $ payée par Visa:</p>
+                        <ol>
+                            <li>« Dis Siri, <strong>ajoute une dépense Épicerie dans MyBudget</strong> »</li>
+                            <li>Siri: « Quel est le montant? » → « 87,90 »</li>
+                            <li>Siri: « Payée par le compte ou par Visa? » → « Visa »</li>
+                            <li>Siri: « Perso ou Base? » → « Perso »</li>
+                            <li>Siri confirme: « Dépense Epicerie de 87,90 $ payée par Visa ajoutée à Perso. »</li>
+                        </ol>
+                        <p>Phrases reconnues:</p>
+                        <ul>
+                            <li><strong>Dépense</strong> - « Ajoute une dépense dans MyBudget », « Ajoute une dépense [catégorie] dans MyBudget », « Ajoute [catégorie] dans MyBudget »</li>
+                            <li><strong>Revenu</strong> - « Ajoute un revenu dans MyBudget », « Ajoute un revenu [catégorie] dans MyBudget » (ex.: Paie)</li>
+                        </ul>
+                        <p>Fonctionnement:</p>
+                        <ul>
+                            <li>La transaction est datée d'aujourd'hui. Siri propose vos catégories visibles, y compris celles que vous avez ajoutées ou renommées.</li>
+                            <li>Synonymes acceptés: « carte de crédit » pour Visa, « compte bancaire » ou « débit » pour le compte, « personnel » pour Perso, « partagé » pour Base.</li>
+                            <li><strong>Base</strong> - Le montant dicté est le <strong>coût total</strong>; votre part est calculée avec <strong>Mon pourcentage</strong> (100 % par défaut). Pour un autre pourcentage, créez votre propre raccourci dans l'app Raccourcis et réglez Mon pourcentage (ex.: 50 %).</li>
+                            <li>Un revenu Base est versé au compte; un revenu Perso n'a pas de mode de paiement.</li>
+                            <li>Si le mois courant est figé, Siri refuse l'ajout.</li>
+                        </ul>
+                        <p>Les raccourcis « Ajouter une dépense » et « Ajouter un revenu » apparaissent aussi dans l'app <strong>Raccourcis</strong> et dans Spotlight. Ouvrez MyBudget une fois après l'installation pour que Siri connaisse vos catégories.</p>
                     </article>
 
                     <article class="guide-article">
@@ -327,6 +377,7 @@
                             <li>Sélectionnez « Envoyer par courriel »</li>
                             <li>Le courriel est prérempli, adressé à votre partenaire et signé à votre nom</li>
                         </ol>
+                        <p>Le courriel est rédigé dans la langue de l'application. Les lignes de données à la fin restent toujours dans le même format (en français), pour que le courriel puisse être importé quelle que soit la langue de votre partenaire.</p>
                         <p>Pour l'importer: Options → <strong>Import courriel</strong>, puis collez le texte. Format reconnu:</p>
                         <pre>DATE:15 mars 2026
 SECTION:Base
@@ -393,6 +444,16 @@ NOTE:Courses de la semaine</pre>
                     <details class="faq-item">
                         <summary>Mes données se synchronisent-elles entre iPhone et Mac?</summary>
                         <p>Non, pas automatiquement: les données sont enregistrées sur chaque appareil. Pour transférer vos données, faites un Export JSON sur un appareil et un Import JSON sur l'autre. Attention: l'import remplace toutes les données de l'appareil qui reçoit.</p>
+                    </details>
+
+                    <details class="faq-item">
+                        <summary>Comment ajouter une dépense avec Siri?</summary>
+                        <p>Dites « Dis Siri, ajoute une dépense Épicerie dans MyBudget ». Siri demande le montant, le mode de paiement (compte ou Visa) et la section (Perso ou Base), puis enregistre la transaction à la date d'aujourd'hui. Pour un revenu: « Ajoute un revenu Paie dans MyBudget ».</p>
+                    </details>
+
+                    <details class="faq-item">
+                        <summary>Comment changer la langue de MyBudget?</summary>
+                        <p>MyBudget suit la langue de votre appareil (français ou anglais). Pour l'application seulement: Réglages → Apps → MyBudget → Langue. Vos données ne changent pas: seul l'affichage est traduit.</p>
                     </details>
 
                     <details class="faq-item">

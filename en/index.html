@@ -45,6 +45,8 @@
                 <span class="badge">iPadOS</span>
                 <span class="badge">macOS</span>
                 <span class="badge">Solo or shared budget</span>
+                <span class="badge">Siri</span>
+                <span class="badge">English · Français</span>
             </div>
         </div>
     </header>
@@ -101,6 +103,18 @@
                         <div class="feature-icon">🏷️</div>
                         <h3>Custom Categories</h3>
                         <p>Over 120 built-in categories you can rename, hide or extend to match your own terms.</p>
+                    </div>
+
+                    <div class="feature-card">
+                        <div class="feature-icon">🗣️</div>
+                        <h3>Siri Shortcuts</h3>
+                        <p>"Add Groceries in MyBudget": Siri asks for the amount, payment and section, then records the transaction.</p>
+                    </div>
+
+                    <div class="feature-card">
+                        <div class="feature-icon">🌐</div>
+                        <h3>English and French</h3>
+                        <p>The app appears in your device's language: English or French (English by default).</p>
                     </div>
 
                     <div class="feature-card">
@@ -163,13 +177,24 @@
                         <h3>📱 The 5 Tabs</h3>
                         <p>The app is organized into 5 main tabs:</p>
                         <ul>
-                            <li><strong>Sommaire (Summary)</strong> - Month overview: start, income, expenses, end</li>
+                            <li><strong>Summary</strong> - Month overview: start, income, expenses, end</li>
                             <li><strong>Base</strong> - Shared budget (common expenses split by percentage)</li>
                             <li><strong>Perso</strong> - Your personal income and expenses</li>
                             <li><strong>Visa</strong> - All transactions paid by Visa</li>
                             <li><strong>Marge</strong> - Line of credit management</li>
                         </ul>
                         <p>The <strong>Options</strong> menu (⋯) gives access to settings, reports and tools.</p>
+                        <p>Base, Perso, Visa and Marge are the app's own names for these tabs and are not translated.</p>
+                    </article>
+
+                    <article class="guide-article">
+                        <h3>🌐 Language</h3>
+                        <p>MyBudget appears in <strong>English</strong> or <strong>French</strong> based on your device's language (English for any other language). To choose a language for MyBudget only: Settings → Apps → MyBudget → Language (on Mac: System Settings → General → Language &amp; Region).</p>
+                        <ul>
+                            <li>Amounts, dates and percentages also follow your language and region. Amounts are in Canadian dollars.</li>
+                            <li>Built-in categories are translated; categories you added or renamed appear exactly as you wrote them.</li>
+                            <li>Your partner can use a different language: exchanged data stays compatible.</li>
+                        </ul>
                     </article>
 
                     <article class="guide-article">
@@ -184,7 +209,7 @@
                             <li><strong>Visa payable</strong> - Total Visa purchases for the month</li>
                             <li><strong>Credit to repay</strong> - Line of credit balance</li>
                         </ul>
-                        <p>For a shared budget, the <strong>Synchro Base avec [partner]</strong> section shows the last send and receipt, the last check, and the Date / Send / Receive buttons.</p>
+                        <p>For a shared budget, the <strong>Base Sync with [partner]</strong> section shows the last send and receipt, the last check, and the Date / Send / Receive buttons.</p>
                     </article>
 
                     <article class="guide-article">
@@ -195,21 +220,47 @@
                             <li><strong>Budget shared with a partner</strong> - Turn off for a single-person budget</li>
                             <li><strong>Partner's name</strong> - Shown only for a shared budget</li>
                         </ul>
-                        <p>Each partner enters the same names, reversed, on their device. Names are used to name and sign exchanged files (e.g. <code>MyBudget_Base_Jos_vers_Marie_2026-12-15.json</code>), to personalize messages and the check report, and to verify where a received file comes from.</p>
-                        <p><strong>Solo budget:</strong> the partner line, the Synchro Base section and the Base exchange options are hidden. The cost / percentage split remains available in Base. You can add a partner at any time by turning the option back on.</p>
+                        <p>Each partner enters the same names, reversed, on their device. Names are used to name and sign exchanged files (e.g. <code>MyBudget_Base_Jos_to_Marie_2026-12-15.json</code>; "vers" instead of "to" when the app is in French), to personalize messages and the check report, and to verify where a received file comes from.</p>
+                        <p><strong>Solo budget:</strong> the partner line, the Base Sync section and the Base exchange options are hidden. The cost / percentage split remains available in Base. You can add a partner at any time by turning the option back on.</p>
                     </article>
 
                     <article class="guide-article">
                         <h3>🏷️ Categories</h3>
-                        <p>Options → <strong>Catégories</strong>, with an Expenses / Income selector. The app provides a base list that you adapt to your own terms:</p>
+                        <p>Options → <strong>Categories</strong>, with an Expenses / Income selector. The app provides a base list that you adapt to your own terms:</p>
                         <ul>
                             <li><strong>Rename</strong> - Tap a category (click on Mac). Existing transactions are updated, except those in frozen months.</li>
                             <li><strong>Hide / Show</strong> - Swipe (right-click on Mac) a built-in category to remove it from the choices</li>
                             <li><strong>Add</strong> - + button to create your own categories</li>
                             <li><strong>Delete</strong> - For added categories; transactions keep their category</li>
-                            <li><strong>Restore built-in list</strong> - Back to the original list, without changing transactions</li>
+                            <li><strong>Restore Provided List</strong> - Back to the original list, without changing transactions</li>
                         </ul>
                         <p>The number of transactions per category is shown. "Adhoc" cannot be changed because the Summary calculations rely on it. The list is included in the JSON export.</p>
+                    </article>
+
+                    <article class="guide-article">
+                        <h3>🗣️ Siri Shortcuts</h3>
+                        <p>Add a transaction by voice, without opening the app. Example for $87.90 of groceries paid by Visa:</p>
+                        <ol>
+                            <li>"Hey Siri, <strong>add Groceries in MyBudget</strong>"</li>
+                            <li>Siri: "What's the amount?" → "87.90"</li>
+                            <li>Siri: "Paid from the account or with Visa?" → "Visa"</li>
+                            <li>Siri: "Perso or Base?" → "Perso"</li>
+                            <li>Siri confirms: "Groceries expense of $87.90 paid with Visa added to Perso."</li>
+                        </ol>
+                        <p>Recognized phrases:</p>
+                        <ul>
+                            <li><strong>Expense</strong> - "Add an expense in MyBudget", "Add a [category] expense in MyBudget", "Add [category] in MyBudget"</li>
+                            <li><strong>Income</strong> - "Add income in MyBudget", "Add [category] income in MyBudget" (e.g. Pay)</li>
+                        </ul>
+                        <p>How it works:</p>
+                        <ul>
+                            <li>The transaction is dated today. Siri offers your visible categories, including those you added or renamed.</li>
+                            <li>Accepted synonyms: "credit card" for Visa, "bank account" or "debit" for the account, "personal" for Perso, "shared" for Base.</li>
+                            <li><strong>Base</strong> - The spoken amount is the <strong>total cost</strong>; your share is calculated with <strong>My Percentage</strong> (100% by default). For another percentage, create your own shortcut in the Shortcuts app and set My Percentage (e.g. 50%).</li>
+                            <li>Base income is paid to the account; Perso income has no payment method.</li>
+                            <li>If the current month is frozen, Siri refuses to add the transaction.</li>
+                        </ul>
+                        <p>The "Add Expense" and "Add Income" shortcuts also appear in the <strong>Shortcuts</strong> app and in Spotlight. Open MyBudget once after installing so Siri learns your categories.</p>
                     </article>
 
                     <article class="guide-article">
@@ -261,23 +312,23 @@
                         <h3>🔄 Recurring Transactions</h3>
                         <p>For monthly expenses (rent, subscriptions, etc.):</p>
                         <ul>
-                            <li>Turn on <strong>Récurrent</strong> when creating the transaction</li>
+                            <li>Turn on <strong>Recurring</strong> when creating the transaction</li>
                             <li>The transaction appears automatically in each following month</li>
-                            <li><strong>Stop the recurrence:</strong> in the first month it should no longer apply, open the transaction and turn off Récurrent. It ends in the previous month.</li>
+                            <li><strong>Stop the recurrence:</strong> in the first month it should no longer apply, open the transaction and turn off Recurring. It ends in the previous month.</li>
                             <li><strong>Duplicate to next month:</strong> long press (right-click on Mac) or swipe right on a transaction</li>
                         </ul>
                     </article>
 
                     <article class="guide-article">
                         <h3>🔒 Freeze Month</h3>
-                        <p>Options → <strong>Figer le mois</strong> locks every transaction of the displayed month. A frozen month can no longer be edited or receive new transactions, and it is excluded from the Base check. Use <strong>Défiger le mois</strong> to unlock it.</p>
+                        <p>Options → <strong>Freeze Month</strong> locks every transaction of the displayed month. A frozen month can no longer be edited or receive new transactions, and it is excluded from the Base check. Use <strong>Unfreeze Month</strong> to unlock it.</p>
                     </article>
 
                     <article class="guide-article">
                         <h3>📊 Budget Tracking and Report</h3>
                         <ul>
-                            <li><strong>Suivi Budget</strong> (Options) - Per category: budgeted, spent, remaining, with a progress bar and usage percentage</li>
-                            <li><strong>Rapport</strong> (Options) - Filters by year, month, section, type and category</li>
+                            <li><strong>Budget Tracking</strong> (Options) - Per category: budgeted, spent, remaining, with a progress bar and usage percentage</li>
+                            <li><strong>Report</strong> (Options) - Filters by year, month, section, type and category</li>
                         </ul>
                     </article>
 
@@ -286,15 +337,15 @@
                         <p>Base transactions are exchanged by file (iCloud Drive, AirDrop, email, etc.):</p>
                         <ol>
                             <li><strong>Date</strong> - Set the sync date: only Base transactions from that date are sent</li>
-                            <li><strong>Envoyer (Send)</strong> - Creates <code>MyBudget_Base_[you]_vers_[partner]_[date].json</code> to pass to your partner</li>
-                            <li><strong>Recevoir (Receive)</strong> - Select the file received from your partner</li>
+                            <li><strong>Send</strong> - Creates <code>MyBudget_Base_[you]_to_[partner]_[date].json</code> to pass to your partner</li>
+                            <li><strong>Receive</strong> - Select the file received from your partner</li>
                         </ol>
                         <ul>
                             <li><strong>Complementary percentage</strong> - Your partner receives 100% - your % (e.g. 60% for you → 40% for them)</li>
                             <li><strong>Origin check</strong> - Your own file is refused. A file from someone else, or meant for someone else, is flagged.</li>
                             <li><strong>First exchange</strong> - If the partner's name isn't set, it is taken from the received file</li>
                             <li><strong>Duplicates</strong> - The same expense entered on both sides is detected; the older version is removed automatically</li>
-                            <li><strong>Categories</strong> - Your partner's categories missing from your list are added to it ("Ajoutée depuis [partner]"). If the same transaction has a different category, the most recent version wins automatically.</li>
+                            <li><strong>Categories</strong> - Your partner's categories missing from your list are added to it ("Added from [partner]"). If the same transaction has a different category, the most recent version wins automatically.</li>
                         </ul>
                     </article>
 
@@ -304,7 +355,7 @@
                         <ul>
                             <li><strong>By month</strong> - Number of transactions, total cost, and both shares adding up to the total cost</li>
                             <li><strong>By transaction</strong> - Differences (cost, percentages, date, recurrence), deleted on one side only, missing on either side</li>
-                            <li><strong>Who fixes it</strong> - The most recent version is considered correct: "À corriger chez moi" (fix on my side) or "À corriger par [partner]", with the exact actions</li>
+                            <li><strong>Who fixes it</strong> - The most recent version is considered correct: "To fix on my side" or "To be fixed by [partner]", with the exact actions</li>
                         </ul>
                         <p>Transactions to fix are marked in the Base tab. The marker turns green once the transaction has been edited since the check. Exchange again to confirm.</p>
                     </article>
@@ -324,10 +375,11 @@
                         <p>To send a transaction by email:</p>
                         <ol>
                             <li>Long press a transaction (or right-click on Mac)</li>
-                            <li>Select "Envoyer par courriel"</li>
+                            <li>Select "Send by Email"</li>
                             <li>The email is pre-filled, addressed to your partner and signed with your name</li>
                         </ol>
-                        <p>To import it: Options → <strong>Import courriel</strong>, then paste the text. Recognized format (French date):</p>
+                        <p>The email is written in the app's language. The data lines at the end always keep the same format (in French), so the email can be imported whatever your partner's language.</p>
+                        <p>To import it: Options → <strong>Import Email</strong>, then paste the text. Recognized format (French date):</p>
                         <pre>DATE:15 mars 2026
 SECTION:Base
 TYPE:Dépense
@@ -352,12 +404,12 @@ NOTE:Weekly groceries</pre>
 
                     <details class="faq-item">
                         <summary>Can I use MyBudget on my own, without a partner?</summary>
-                        <p>Yes. In Options → Participants, turn off "Budget partagé avec un partenaire". Exchange features are hidden, but the cost / percentage split remains available. You can add a partner later.</p>
+                        <p>Yes. In Options → Participants, turn off "Budget shared with a partner". Exchange features are hidden, but the cost / percentage split remains available. You can add a partner later.</p>
                     </details>
 
                     <details class="faq-item">
                         <summary>How do I share my Base transactions with my partner?</summary>
-                        <p>In the Summary, set the sync Date, tap Envoyer (Send) and pass the file to your partner (iCloud Drive, AirDrop, email…). Your partner taps Recevoir (Receive) and selects the file. The percentage is inverted automatically (100% - your %), and a check compares both Base budgets.</p>
+                        <p>In the Summary, set the sync Date, tap Send and pass the file to your partner (iCloud Drive, AirDrop, email…). Your partner taps Receive and selects the file. The percentage is inverted automatically (100% - your %), and a check compares both Base budgets.</p>
                     </details>
 
                     <details class="faq-item">
@@ -372,7 +424,7 @@ NOTE:Weekly groceries</pre>
 
                     <details class="faq-item">
                         <summary>How do I stop a recurring transaction?</summary>
-                        <p>Go to the first month it should no longer apply, open it and turn off "Récurrent". The recurrence ends in the previous month.</p>
+                        <p>Go to the first month it should no longer apply, open it and turn off "Recurring". The recurrence ends in the previous month.</p>
                     </details>
 
                     <details class="faq-item">
@@ -387,12 +439,22 @@ NOTE:Weekly groceries</pre>
 
                     <details class="faq-item">
                         <summary>How do I change the month's starting balance?</summary>
-                        <p>In the Perso tab, tap the "Début" amount to edit it. This is useful for your first month.</p>
+                        <p>In the Perso tab, tap the "Start" amount to edit it. This is useful for your first month.</p>
                     </details>
 
                     <details class="faq-item">
                         <summary>Does my data sync between iPhone and Mac?</summary>
                         <p>Not automatically: data is stored on each device. To move your data, use Export JSON on one device and Import JSON on the other. Note: importing replaces all data on the receiving device.</p>
+                    </details>
+
+                    <details class="faq-item">
+                        <summary>How do I add an expense with Siri?</summary>
+                        <p>Say "Hey Siri, add Groceries in MyBudget". Siri asks for the amount, the payment method (account or Visa) and the section (Perso or Base), then records the transaction with today's date. For income: "Add Pay income in MyBudget".</p>
+                    </details>
+
+                    <details class="faq-item">
+                        <summary>How do I change MyBudget's language?</summary>
+                        <p>MyBudget follows your device's language (English or French). For the app only: Settings → Apps → MyBudget → Language. Your data doesn't change: only the display is translated.</p>
                     </details>
 
                     <details class="faq-item">
